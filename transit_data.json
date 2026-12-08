@@ -1,263 +1,5 @@
 [
   {
-    "date": "2026-12-07",
-    "planets": {
-      "Sun": {
-        "longitude": 255.3861,
-        "sign": "射手座",
-        "degree": 15.39,
-        "retrograde": false,
-        "speed": 1.0157
-      },
-      "Moon": {
-        "longitude": 238.4271,
-        "sign": "蠍座",
-        "degree": 28.43,
-        "retrograde": false,
-        "speed": 12.148
-      },
-      "Mercury": {
-        "longitude": 241.7318,
-        "sign": "射手座",
-        "degree": 1.73,
-        "retrograde": false,
-        "speed": 1.5179
-      },
-      "Venus": {
-        "longitude": 212.1122,
-        "sign": "蠍座",
-        "degree": 2.11,
-        "retrograde": false,
-        "speed": 0.7001
-      },
-      "Mars": {
-        "longitude": 154.2164,
-        "sign": "乙女座",
-        "degree": 4.22,
-        "retrograde": false,
-        "speed": 0.33
-      },
-      "Jupiter": {
-        "longitude": 146.9744,
-        "sign": "獅子座",
-        "degree": 26.97,
-        "retrograde": false,
-        "speed": 0.0181
-      },
-      "Saturn": {
-        "longitude": 7.9421,
-        "sign": "牡羊座",
-        "degree": 7.94,
-        "retrograde": true,
-        "speed": -0.0064
-      },
-      "Uranus": {
-        "longitude": 63.1945,
-        "sign": "双子座",
-        "degree": 3.19,
-        "retrograde": true,
-        "speed": -0.0408
-      },
-      "Neptune": {
-        "longitude": 1.6213,
-        "sign": "牡羊座",
-        "degree": 1.62,
-        "retrograde": true,
-        "speed": -0.0031
-      },
-      "Pluto": {
-        "longitude": 303.7,
-        "sign": "水瓶座",
-        "degree": 3.7,
-        "retrograde": false,
-        "speed": 0.023
-      },
-      "NorthNode": {
-        "longitude": 324.141,
-        "sign": "水瓶座",
-        "degree": 24.14,
-        "retrograde": true,
-        "speed": -0.0529
-      }
-    },
-    "aspects": [
-      {
-        "planet1": "Sun",
-        "planet2": "Saturn",
-        "aspect": "trine",
-        "orb": 7.44
-      },
-      {
-        "planet1": "Moon",
-        "planet2": "Mercury",
-        "aspect": "conjunction",
-        "orb": 3.3
-      },
-      {
-        "planet1": "Moon",
-        "planet2": "Mars",
-        "aspect": "square",
-        "orb": 5.79
-      },
-      {
-        "planet1": "Moon",
-        "planet2": "Jupiter",
-        "aspect": "square",
-        "orb": 1.45
-      },
-      {
-        "planet1": "Moon",
-        "planet2": "Uranus",
-        "aspect": "opposition",
-        "orb": 4.77
-      },
-      {
-        "planet1": "Moon",
-        "planet2": "Neptune",
-        "aspect": "trine",
-        "orb": 3.19
-      },
-      {
-        "planet1": "Moon",
-        "planet2": "Pluto",
-        "aspect": "sextile",
-        "orb": 5.27
-      },
-      {
-        "planet1": "Moon",
-        "planet2": "NorthNode",
-        "aspect": "square",
-        "orb": 4.29
-      },
-      {
-        "planet1": "Mercury",
-        "planet2": "Mars",
-        "aspect": "square",
-        "orb": 2.48
-      },
-      {
-        "planet1": "Mercury",
-        "planet2": "Jupiter",
-        "aspect": "square",
-        "orb": 4.76
-      },
-      {
-        "planet1": "Mercury",
-        "planet2": "Saturn",
-        "aspect": "trine",
-        "orb": 6.21
-      },
-      {
-        "planet1": "Mercury",
-        "planet2": "Uranus",
-        "aspect": "opposition",
-        "orb": 1.46
-      },
-      {
-        "planet1": "Mercury",
-        "planet2": "Neptune",
-        "aspect": "trine",
-        "orb": 0.11
-      },
-      {
-        "planet1": "Mercury",
-        "planet2": "Pluto",
-        "aspect": "sextile",
-        "orb": 1.97
-      },
-      {
-        "planet1": "Mercury",
-        "planet2": "NorthNode",
-        "aspect": "square",
-        "orb": 7.59
-      },
-      {
-        "planet1": "Venus",
-        "planet2": "Mars",
-        "aspect": "sextile",
-        "orb": 2.1
-      },
-      {
-        "planet1": "Venus",
-        "planet2": "Jupiter",
-        "aspect": "sextile",
-        "orb": 5.14
-      },
-      {
-        "planet1": "Venus",
-        "planet2": "Pluto",
-        "aspect": "square",
-        "orb": 1.59
-      },
-      {
-        "planet1": "Venus",
-        "planet2": "NorthNode",
-        "aspect": "trine",
-        "orb": 7.97
-      },
-      {
-        "planet1": "Mars",
-        "planet2": "Jupiter",
-        "aspect": "conjunction",
-        "orb": 7.24
-      },
-      {
-        "planet1": "Mars",
-        "planet2": "Uranus",
-        "aspect": "square",
-        "orb": 1.02
-      },
-      {
-        "planet1": "Jupiter",
-        "planet2": "Uranus",
-        "aspect": "square",
-        "orb": 6.22
-      },
-      {
-        "planet1": "Jupiter",
-        "planet2": "NorthNode",
-        "aspect": "opposition",
-        "orb": 2.83
-      },
-      {
-        "planet1": "Saturn",
-        "planet2": "Uranus",
-        "aspect": "sextile",
-        "orb": 4.75
-      },
-      {
-        "planet1": "Saturn",
-        "planet2": "Neptune",
-        "aspect": "conjunction",
-        "orb": 6.32
-      },
-      {
-        "planet1": "Saturn",
-        "planet2": "Pluto",
-        "aspect": "sextile",
-        "orb": 4.24
-      },
-      {
-        "planet1": "Uranus",
-        "planet2": "Neptune",
-        "aspect": "sextile",
-        "orb": 1.57
-      },
-      {
-        "planet1": "Uranus",
-        "planet2": "Pluto",
-        "aspect": "trine",
-        "orb": 0.51
-      },
-      {
-        "planet1": "Neptune",
-        "planet2": "Pluto",
-        "aspect": "sextile",
-        "orb": 2.08
-      }
-    ]
-  },
-  {
     "date": "2026-12-08",
     "planets": {
       "Sun": {
@@ -1526,6 +1268,198 @@
         "planet2": "Pluto",
         "aspect": "sextile",
         "orb": 2.23
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "planets": {
+      "Sun": {
+        "longitude": 262.5019,
+        "sign": "射手座",
+        "degree": 22.5,
+        "retrograde": false,
+        "speed": 1.0172
+      },
+      "Moon": {
+        "longitude": 321.692,
+        "sign": "水瓶座",
+        "degree": 21.69,
+        "retrograde": false,
+        "speed": 11.9566
+      },
+      "Mercury": {
+        "longitude": 252.457,
+        "sign": "射手座",
+        "degree": 12.46,
+        "retrograde": false,
+        "speed": 1.5428
+      },
+      "Venus": {
+        "longitude": 217.4355,
+        "sign": "蠍座",
+        "degree": 7.44,
+        "retrograde": false,
+        "speed": 0.8154
+      },
+      "Mars": {
+        "longitude": 156.3502,
+        "sign": "乙女座",
+        "degree": 6.35,
+        "retrograde": false,
+        "speed": 0.2785
+      },
+      "Jupiter": {
+        "longitude": 147.0211,
+        "sign": "獅子座",
+        "degree": 27.02,
+        "retrograde": true,
+        "speed": -0.0048
+      },
+      "Saturn": {
+        "longitude": 7.9424,
+        "sign": "牡羊座",
+        "degree": 7.94,
+        "retrograde": false,
+        "speed": 0.0064
+      },
+      "Uranus": {
+        "longitude": 62.9152,
+        "sign": "双子座",
+        "degree": 2.92,
+        "retrograde": true,
+        "speed": -0.0389
+      },
+      "Neptune": {
+        "longitude": 1.6135,
+        "sign": "牡羊座",
+        "degree": 1.61,
+        "retrograde": false,
+        "speed": 0.0009
+      },
+      "Pluto": {
+        "longitude": 303.8691,
+        "sign": "水瓶座",
+        "degree": 3.87,
+        "retrograde": false,
+        "speed": 0.0252
+      },
+      "NorthNode": {
+        "longitude": 323.7705,
+        "sign": "水瓶座",
+        "degree": 23.77,
+        "retrograde": true,
+        "speed": -0.0529
+      }
+    },
+    "aspects": [
+      {
+        "planet1": "Sun",
+        "planet2": "Moon",
+        "aspect": "sextile",
+        "orb": 0.81
+      },
+      {
+        "planet1": "Sun",
+        "planet2": "Jupiter",
+        "aspect": "trine",
+        "orb": 4.52
+      },
+      {
+        "planet1": "Sun",
+        "planet2": "NorthNode",
+        "aspect": "sextile",
+        "orb": 1.27
+      },
+      {
+        "planet1": "Moon",
+        "planet2": "Jupiter",
+        "aspect": "opposition",
+        "orb": 5.33
+      },
+      {
+        "planet1": "Moon",
+        "planet2": "NorthNode",
+        "aspect": "conjunction",
+        "orb": 2.08
+      },
+      {
+        "planet1": "Mercury",
+        "planet2": "Mars",
+        "aspect": "square",
+        "orb": 6.11
+      },
+      {
+        "planet1": "Mercury",
+        "planet2": "Saturn",
+        "aspect": "trine",
+        "orb": 4.51
+      },
+      {
+        "planet1": "Venus",
+        "planet2": "Mars",
+        "aspect": "sextile",
+        "orb": 1.09
+      },
+      {
+        "planet1": "Venus",
+        "planet2": "Pluto",
+        "aspect": "square",
+        "orb": 3.57
+      },
+      {
+        "planet1": "Mars",
+        "planet2": "Uranus",
+        "aspect": "square",
+        "orb": 3.44
+      },
+      {
+        "planet1": "Jupiter",
+        "planet2": "Uranus",
+        "aspect": "square",
+        "orb": 5.89
+      },
+      {
+        "planet1": "Jupiter",
+        "planet2": "NorthNode",
+        "aspect": "opposition",
+        "orb": 3.25
+      },
+      {
+        "planet1": "Saturn",
+        "planet2": "Uranus",
+        "aspect": "sextile",
+        "orb": 5.03
+      },
+      {
+        "planet1": "Saturn",
+        "planet2": "Neptune",
+        "aspect": "conjunction",
+        "orb": 6.33
+      },
+      {
+        "planet1": "Saturn",
+        "planet2": "Pluto",
+        "aspect": "sextile",
+        "orb": 4.07
+      },
+      {
+        "planet1": "Uranus",
+        "planet2": "Neptune",
+        "aspect": "sextile",
+        "orb": 1.3
+      },
+      {
+        "planet1": "Uranus",
+        "planet2": "Pluto",
+        "aspect": "trine",
+        "orb": 0.95
+      },
+      {
+        "planet1": "Neptune",
+        "planet2": "Pluto",
+        "aspect": "sextile",
+        "orb": 2.26
       }
     ]
   }
